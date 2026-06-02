@@ -1,6 +1,12 @@
-def main():
-    print("Hello from todo-api!")
+from fastapi import FastAPI
+from app.routersgi import todos
+
+app = FastAPI()
 
 
-if __name__ == "__main__":
-    main()
+app.include_router(
+    todos.router,
+    prefix="/todos",
+    tags=["Todos"]
+)
+

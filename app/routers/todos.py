@@ -3,7 +3,7 @@ from app.services import todo_service
 
 router = APIRouter()
 
-@router.get("/todos")
+@router.get("/")
 def get_all_todos():
     return todo_service.get_todos()
 

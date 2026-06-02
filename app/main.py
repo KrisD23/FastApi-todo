@@ -1,5 +1,5 @@
 from fastapi import FastAPI
-from app.routersgi import todos
+from app.routers import todos
 
 app = FastAPI()
 
